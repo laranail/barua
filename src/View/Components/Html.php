@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Simtabi\Laranail\Barua\View\Components;
 
@@ -12,7 +14,7 @@ class Html extends BaseComponent
      */
     public function __construct(
         public readonly string $lang = 'en',
-        public readonly string $dir = 'ltr'
+        public readonly string $dir = 'ltr',
     ) {
         parent::__construct();
     }
