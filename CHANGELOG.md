@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-15
+
 ### Changed -- `laravel/framework` floor raised to 13.46
 
 - `laravel/framework` now requires `^13.46`. Releases from 13.0.0 to 13.45.x are named by security
@@ -87,4 +89,5 @@ through `pelago/emogrifier`, events and jobs for queued delivery, and SVG suppor
 `jamesbwi/blade-svg`. The facade, builder and events existed; the inlining never used emogrifier,
 the job was empty, and the SVG package was never called.
 
-[Unreleased]: https://github.com/laranail/barua/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/laranail/barua/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/laranail/barua/compare/v0.1.0...v0.1.1
